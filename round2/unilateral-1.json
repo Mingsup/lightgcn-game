@@ -1,0 +1,206 @@
+[
+  {
+    "fold": 1,
+    "seed": 17,
+    "movable": 956,
+    "solo_gain": 956,
+    "solo_check": {
+      "checked": 4,
+      "max_relative_error": 1.106870439748775e-08,
+      "min_relative_margin": 0.1801987446594968
+    },
+    "median_solo_relative": 0.4191069306010914,
+    "direct": {
+      "solo_gain": 956,
+      "above_base": 786,
+      "below_base": 170,
+      "prefer_move": 956,
+      "lose_prefer_move": 170,
+      "median_relative_vs_base": 0.05950105983388898,
+      "median_relative_vs_undo": 0.4063777225151869,
+      "min_solo_relative": 0.18053320185775612,
+      "min_relative_vs_undo": 0.18177300034517607
+    },
+    "full": {
+      "above_base": 145,
+      "below_base": 811,
+      "prefer_move": 956,
+      "lose_prefer_move": 811,
+      "median_relative_vs_base": -0.3330640789530953,
+      "median_relative_vs_undo": 0.46542900377842356,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 1.2154849793333256e-08,
+        "min_relative_margin": 0.17549467365451288
+      }
+    },
+    "local": {
+      "above_base": 264,
+      "below_base": 692,
+      "prefer_move": 956,
+      "lose_prefer_move": 692,
+      "median_relative_vs_base": -0.05137759176976908,
+      "median_relative_vs_undo": 0.39508535861261795,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 1.3155224021232925e-08,
+        "min_relative_margin": 0.15295218755407325
+      }
+    },
+    "freeze": {
+      "above_base": 266,
+      "below_base": 690,
+      "prefer_move": 956,
+      "lose_prefer_move": 690,
+      "median_relative_vs_base": -0.05234245543513044,
+      "median_relative_vs_undo": 0.39844060005394666,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 8.37742053505508e-09,
+        "min_relative_margin": 0.15208117725738113
+      },
+      "solo_gain": 956,
+      "solo_check": {
+        "checked": 4,
+        "max_relative_error": 1.0055033472511354e-08,
+        "min_relative_margin": 0.17958355398358816
+      }
+    }
+  },
+  {
+    "fold": 1,
+    "seed": 29,
+    "movable": 956,
+    "solo_gain": 956,
+    "solo_check": {
+      "checked": 4,
+      "max_relative_error": 1.1437081171017383e-08,
+      "min_relative_margin": 0.16069853811563717
+    },
+    "median_solo_relative": 0.42606263748592565,
+    "direct": {
+      "solo_gain": 956,
+      "above_base": 800,
+      "below_base": 156,
+      "prefer_move": 956,
+      "lose_prefer_move": 156,
+      "median_relative_vs_base": 0.06095303662286955,
+      "median_relative_vs_undo": 0.41342460671618053,
+      "min_solo_relative": 0.16117960639338524,
+      "min_relative_vs_undo": 0.15875867905885976
+    },
+    "full": {
+      "above_base": 148,
+      "below_base": 808,
+      "prefer_move": 956,
+      "lose_prefer_move": 808,
+      "median_relative_vs_base": -0.3324388248733351,
+      "median_relative_vs_undo": 0.47089921579959826,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 1.1911932995545271e-08,
+        "min_relative_margin": 0.16527391322288465
+      }
+    },
+    "local": {
+      "above_base": 260,
+      "below_base": 696,
+      "prefer_move": 956,
+      "lose_prefer_move": 696,
+      "median_relative_vs_base": -0.05128245849927959,
+      "median_relative_vs_undo": 0.40269016193927176,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 1.516311010085758e-08,
+        "min_relative_margin": 0.13758672429655627
+      }
+    },
+    "freeze": {
+      "above_base": 289,
+      "below_base": 667,
+      "prefer_move": 956,
+      "lose_prefer_move": 667,
+      "median_relative_vs_base": -0.05019301646189267,
+      "median_relative_vs_undo": 0.4066795356442112,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 7.497784837440236e-09,
+        "min_relative_margin": 0.13741297102231187
+      },
+      "solo_gain": 956,
+      "solo_check": {
+        "checked": 4,
+        "max_relative_error": 2.4045994861943143e-08,
+        "min_relative_margin": 0.16063075333979482
+      }
+    }
+  },
+  {
+    "fold": 1,
+    "seed": 43,
+    "movable": 956,
+    "solo_gain": 956,
+    "solo_check": {
+      "checked": 4,
+      "max_relative_error": 1.2913293767624623e-08,
+      "min_relative_margin": 0.15979852942929829
+    },
+    "median_solo_relative": 0.42345304154021834,
+    "direct": {
+      "solo_gain": 956,
+      "above_base": 791,
+      "below_base": 165,
+      "prefer_move": 956,
+      "lose_prefer_move": 165,
+      "median_relative_vs_base": 0.05690305319729949,
+      "median_relative_vs_undo": 0.4086430825314461,
+      "min_solo_relative": 0.16012017460657257,
+      "min_relative_vs_undo": 0.16126735095407851
+    },
+    "full": {
+      "above_base": 143,
+      "below_base": 813,
+      "prefer_move": 956,
+      "lose_prefer_move": 813,
+      "median_relative_vs_base": -0.3271795897944474,
+      "median_relative_vs_undo": 0.4688311381667801,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 2.11622130930067e-08,
+        "min_relative_margin": 0.15936065606425387
+      }
+    },
+    "local": {
+      "above_base": 275,
+      "below_base": 681,
+      "prefer_move": 956,
+      "lose_prefer_move": 681,
+      "median_relative_vs_base": -0.05192363649355436,
+      "median_relative_vs_undo": 0.39842023275892235,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 6.568193100520148e-09,
+        "min_relative_margin": 0.13802084831804318
+      }
+    },
+    "freeze": {
+      "above_base": 285,
+      "below_base": 671,
+      "prefer_move": 956,
+      "lose_prefer_move": 671,
+      "median_relative_vs_base": -0.05231220445613466,
+      "median_relative_vs_undo": 0.4019603775749532,
+      "undo_check": {
+        "checked": 4,
+        "max_relative_error": 8.05185695895716e-09,
+        "min_relative_margin": 0.1373081011260867
+      },
+      "solo_gain": 956,
+      "solo_check": {
+        "checked": 4,
+        "max_relative_error": 7.393314405135243e-09,
+        "min_relative_margin": 0.15928485245136392
+      }
+    }
+  }
+]

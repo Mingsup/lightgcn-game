@@ -1,0 +1,167 @@
+[
+  {
+    "fold": 1,
+    "seed": 17,
+    "user": 450,
+    "checked": 507,
+    "failed": 507,
+    "creator": 324,
+    "rival": 2,
+    "norm_a": 8.136158624207736,
+    "cross_sum": 17.941768799867543
+  },
+  {
+    "fold": 1,
+    "seed": 29,
+    "user": 450,
+    "checked": 507,
+    "failed": 507,
+    "creator": 324,
+    "rival": 2,
+    "norm_a": 7.914118887731608,
+    "cross_sum": 17.01205047201725
+  },
+  {
+    "fold": 1,
+    "seed": 43,
+    "user": 450,
+    "checked": 507,
+    "failed": 507,
+    "creator": 324,
+    "rival": 2,
+    "norm_a": 7.40438505959953,
+    "cross_sum": 16.59351520553547
+  },
+  {
+    "fold": 2,
+    "seed": 17,
+    "user": 846,
+    "checked": 581,
+    "failed": 581,
+    "creator": 740,
+    "rival": 1,
+    "norm_a": 4.275113230988716,
+    "cross_sum": 11.149578529067204
+  },
+  {
+    "fold": 2,
+    "seed": 29,
+    "user": 846,
+    "checked": 581,
+    "failed": 581,
+    "creator": 1084,
+    "rival": 1,
+    "norm_a": 4.21792892454587,
+    "cross_sum": 11.411918549516098
+  },
+  {
+    "fold": 2,
+    "seed": 43,
+    "user": 846,
+    "checked": 581,
+    "failed": 581,
+    "creator": 1084,
+    "rival": 1,
+    "norm_a": 4.222369738013527,
+    "cross_sum": 11.615813104833624
+  },
+  {
+    "fold": 3,
+    "seed": 17,
+    "user": 450,
+    "checked": 581,
+    "failed": 581,
+    "creator": 289,
+    "rival": 5,
+    "norm_a": 9.558102132663201,
+    "cross_sum": 16.955809750044384
+  },
+  {
+    "fold": 3,
+    "seed": 29,
+    "user": 450,
+    "checked": 581,
+    "failed": 581,
+    "creator": 324,
+    "rival": 5,
+    "norm_a": 9.193261288476592,
+    "cross_sum": 16.012634740617994
+  },
+  {
+    "fold": 3,
+    "seed": 43,
+    "user": 450,
+    "checked": 581,
+    "failed": 581,
+    "creator": 306,
+    "rival": 5,
+    "norm_a": 9.481896267671273,
+    "cross_sum": 16.518631270519606
+  },
+  {
+    "fold": 4,
+    "seed": 17,
+    "user": 450,
+    "checked": 551,
+    "failed": 551,
+    "creator": 324,
+    "rival": 3,
+    "norm_a": 7.922736499660402,
+    "cross_sum": 14.940846731845074
+  },
+  {
+    "fold": 4,
+    "seed": 29,
+    "user": 450,
+    "checked": 551,
+    "failed": 551,
+    "creator": 740,
+    "rival": 3,
+    "norm_a": 8.455248762058835,
+    "cross_sum": 16.005224293467137
+  },
+  {
+    "fold": 4,
+    "seed": 43,
+    "user": 450,
+    "checked": 551,
+    "failed": 551,
+    "creator": 740,
+    "rival": 3,
+    "norm_a": 7.661465423328496,
+    "cross_sum": 15.252412064037863
+  },
+  {
+    "fold": 5,
+    "seed": 17,
+    "user": 450,
+    "checked": 510,
+    "failed": 510,
+    "creator": 740,
+    "rival": 5,
+    "norm_a": 6.245576596560693,
+    "cross_sum": 13.628876450241279
+  },
+  {
+    "fold": 5,
+    "seed": 29,
+    "user": 450,
+    "checked": 510,
+    "failed": 510,
+    "creator": 740,
+    "rival": 5,
+    "norm_a": 6.372475322856527,
+    "cross_sum": 14.105198838523624
+  },
+  {
+    "fold": 5,
+    "seed": 43,
+    "user": 450,
+    "checked": 510,
+    "failed": 510,
+    "creator": 740,
+    "rival": 5,
+    "norm_a": 6.074670042157734,
+    "cross_sum": 13.662321436670663
+  }
+]

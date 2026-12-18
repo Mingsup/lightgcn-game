@@ -1,0 +1,154 @@
+.version 7.5
+.target sm_80
+.address_size 64
+
+// Use 128 threads per block. Each warp processes one BPR triple.
+// Embedding and gradient arrays have 32 float32 columns. All input
+// indices refer to rows in the same (user, item) array. Clear grad before
+// launch. The three atomic updates accumulate the SUM, not the mean.
+.visible .entry bpr(
+    .param .u64 _emb,
+    .param .u64 _pos,
+    .param .u64 _neg,
+    .param .u64 _usr,
+    .param .u64 _grad,
+    .param .u32 _count
+)
+{
+    .reg .pred %end;
+    .reg .b32 %r<10>;
+    .reg .b64 %d<17>;
+    .reg .f32 %f<14>;
+
+    mov.u32 %r0, %ctaid.x;
+    mov.u32 %r1, %ntid.x;
+    mov.u32 %r2, %tid.x;
+    mad.lo.u32 %r3, %r0, %r1, %r2;
+    shr.u32 %r4, %r3, 5;
+    ld.param.u32 %r5, [_count];
+    setp.ge.u32 %end, %r4, %r5;
+    @%end ret;
+    and.b32 %r6, %r3, 31;
+
+    ld.param.u64 %d0, [_emb];
+    ld.param.u64 %d1, [_pos];
+    ld.param.u64 %d2, [_neg];
+    ld.param.u64 %d3, [_usr];
+    ld.param.u64 %d4, [_grad];
+    mul.wide.u32 %d5, %r4, 4;
+    add.u64 %d1, %d1, %d5;
+    add.u64 %d2, %d2, %d5;
+    add.u64 %d3, %d3, %d5;
+    ld.global.u32 %r7, [%d1];
+    ld.global.u32 %r8, [%d2];
+    ld.global.u32 %r9, [%d3];
+
+    mul.wide.u32 %d6, %r6, 4;
+    mad.wide.u32 %d7, %r7, 128, %d6;
+    mad.wide.u32 %d8, %r8, 128, %d6;
+    mad.wide.u32 %d9, %r9, 128, %d6;
+    add.u64 %d10, %d0, %d7;
+    add.u64 %d11, %d0, %d8;
+    add.u64 %d12, %d0, %d9;
+    ld.global.f32 %f0, [%d10];
+    ld.global.f32 %f1, [%d11];
+    ld.global.f32 %f2, [%d12];
+
+    // Butterfly all-reduce of user dot (pos - neg).
+    sub.rn.f32 %f3, %f0, %f1;
+    mul.rn.f32 %f4, %f2, %f3;
+    shfl.sync.bfly.b32 %f5, %f4, 16, 31, 0xffffffff;
+    add.rn.f32 %f4, %f4, %f5;
+    shfl.sync.bfly.b32 %f5, %f4, 8, 31, 0xffffffff;
+    add.rn.f32 %f4, %f4, %f5;
+    shfl.sync.bfly.b32 %f5, %f4, 4, 31, 0xffffffff;
+    add.rn.f32 %f4, %f4, %f5;
+    shfl.sync.bfly.b32 %f5, %f4, 2, 31, 0xffffffff;
+    add.rn.f32 %f4, %f4, %f5;
+    shfl.sync.bfly.b32 %f5, %f4, 1, 31, 0xffffffff;
+    add.rn.f32 %f4, %f4, %f5;
+
+    // d loss / d logit = -1 / (1 + exp(clip(logit,-40,40))).
+    max.f32 %f4, %f4, 0fc2200000;
+    min.f32 %f4, %f4, 0f42200000;
+    mul.rn.f32 %f6, %f4, 0f3fb8aa3b;
+    ex2.approx.f32 %f7, %f6;
+    add.rn.f32 %f7, %f7, 0f3f800000;
+    div.rn.f32 %f8, 0fbf800000, %f7;
+    mul.rn.f32 %f9, %f8, %f2;
+    neg.f32 %f10, %f9;
+    mul.rn.f32 %f11, %f8, %f3;
+    add.u64 %d13, %d4, %d7;
+    add.u64 %d14, %d4, %d8;
+    add.u64 %d15, %d4, %d9;
+    red.global.add.f32 [%d13], %f9;
+    red.global.add.f32 [%d14], %f10;
+    red.global.add.f32 [%d15], %f11;
+    ret;
+}
+
+// One thread per scalar parameter. Input dx is back-propagated to x.
+// scale = 1/count, inv1 = 1/(1-0.9^t), inv2 = 1/(1-0.999^t).
+.visible .entry adam(
+    .param .u64 _x,
+    .param .u64 _dx,
+    .param .u64 _a,
+    .param .u64 _b,
+    .param .u32 _n,
+    .param .f32 _scale,
+    .param .f32 _reg,
+    .param .f32 _lr,
+    .param .f32 _inv1,
+    .param .f32 _inv2
+)
+{
+    .reg .pred %end;
+    .reg .b32 %r<5>;
+    .reg .b64 %d<5>;
+    .reg .f32 %f<17>;
+
+    mov.u32 %r0, %ctaid.x;
+    mov.u32 %r1, %ntid.x;
+    mov.u32 %r2, %tid.x;
+    mad.lo.u32 %r3, %r0, %r1, %r2;
+    ld.param.u32 %r4, [_n];
+    setp.ge.u32 %end, %r3, %r4;
+    @%end ret;
+    ld.param.u64 %d0, [_x];
+    ld.param.u64 %d1, [_dx];
+    ld.param.u64 %d2, [_a];
+    ld.param.u64 %d3, [_b];
+    mul.wide.u32 %d4, %r3, 4;
+    add.u64 %d0, %d0, %d4;
+    add.u64 %d1, %d1, %d4;
+    add.u64 %d2, %d2, %d4;
+    add.u64 %d3, %d3, %d4;
+    ld.global.f32 %f0, [%d0];
+    ld.global.f32 %f1, [%d1];
+    ld.global.f32 %f2, [%d2];
+    ld.global.f32 %f3, [%d3];
+    ld.param.f32 %f4, [_scale];
+    ld.param.f32 %f5, [_reg];
+    ld.param.f32 %f6, [_lr];
+    ld.param.f32 %f7, [_inv1];
+    ld.param.f32 %f8, [_inv2];
+
+    mul.rn.f32 %f9, %f1, %f4;
+    fma.rn.f32 %f9, %f0, %f5, %f9;
+    mul.rn.f32 %f10, %f9, %f9;
+    mul.rn.f32 %f2, %f2, 0f3f666666;
+    fma.rn.f32 %f2, %f9, 0f3dcccccd, %f2;
+    mul.rn.f32 %f3, %f3, 0f3f7fbe77;
+    fma.rn.f32 %f3, %f10, 0f3a83126f, %f3;
+    st.global.f32 [%d2], %f2;
+    st.global.f32 [%d3], %f3;
+    mul.rn.f32 %f11, %f2, %f7;
+    mul.rn.f32 %f12, %f3, %f8;
+    sqrt.rn.f32 %f13, %f12;
+    add.rn.f32 %f13, %f13, 0f322bcc77;
+    mul.rn.f32 %f14, %f11, %f6;
+    div.rn.f32 %f15, %f14, %f13;
+    sub.rn.f32 %f16, %f0, %f15;
+    st.global.f32 [%d0], %f16;
+    ret;
+}

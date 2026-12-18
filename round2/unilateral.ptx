@@ -1,0 +1,79 @@
+.version 7.5
+.target sm_80
+.address_size 64
+
+// One warp per (user u, edited item h). Normalizer ratio
+// sum_j p[u,j] * exp(w[u,h]*v[h,j] + c[u,h]*m[h,j]).
+.visible .entry ratio(
+    .param .u64 _p, .param .u64 _w, .param .u64 _c,
+    .param .u64 _v, .param .u64 _m, .param .u64 _out,
+    .param .u32 _pairs, .param .u32 _edits, .param .u32 _items
+)
+{
+    .reg .pred %end;
+    .reg .b32 %r<16>;
+    .reg .b64 %d<16>;
+    .reg .f32 %f<10>;
+    mov.u32 %r0, %ctaid.x;
+    mov.u32 %r1, %ntid.x;
+    mov.u32 %r2, %tid.x;
+    mad.lo.u32 %r3, %r0, %r1, %r2;
+    shr.u32 %r4, %r3, 5;
+    ld.param.u32 %r5, [_pairs];
+    setp.ge.u32 %end, %r4, %r5;
+    @%end ret;
+    ld.param.u32 %r6, [_edits];
+    ld.param.u32 %r7, [_items];
+    div.u32 %r8, %r4, %r6;
+    rem.u32 %r9, %r4, %r6;
+    and.b32 %r10, %r3, 31;
+    ld.param.u64 %d0, [_p];
+    ld.param.u64 %d1, [_w];
+    ld.param.u64 %d2, [_c];
+    ld.param.u64 %d3, [_v];
+    ld.param.u64 %d4, [_m];
+    ld.param.u64 %d5, [_out];
+    mul.wide.u32 %d6, %r4, 4;
+    add.u64 %d1, %d1, %d6;
+    add.u64 %d2, %d2, %d6;
+    add.u64 %d5, %d5, %d6;
+    ld.global.f32 %f0, [%d1];
+    ld.global.f32 %f1, [%d2];
+    mad.lo.u32 %r11, %r8, %r7, %r10;
+    mad.lo.u32 %r12, %r9, %r7, %r10;
+    mad.wide.u32 %d0, %r11, 4, %d0;
+    mad.wide.u32 %d3, %r12, 4, %d3;
+    mad.wide.u32 %d4, %r12, 4, %d4;
+    mov.f32 %f2, 0f00000000;
+    mov.u32 %r13, %r10;
+loop:
+    setp.ge.u32 %end, %r13, %r7;
+    @%end bra reduce;
+    ld.global.f32 %f3, [%d0];
+    ld.global.f32 %f4, [%d3];
+    ld.global.f32 %f5, [%d4];
+    mul.rn.f32 %f6, %f4, %f0;
+    fma.rn.f32 %f6, %f5, %f1, %f6;
+    mul.rn.f32 %f6, %f6, 0f3FB8AA3B;
+    ex2.approx.f32 %f7, %f6;
+    fma.rn.f32 %f2, %f3, %f7, %f2;
+    add.u64 %d0, %d0, 128;
+    add.u64 %d3, %d3, 128;
+    add.u64 %d4, %d4, 128;
+    add.u32 %r13, %r13, 32;
+    bra loop;
+reduce:
+    shfl.sync.bfly.b32 %f8, %f2, 16, 31, 0xffffffff;
+    add.rn.f32 %f2, %f2, %f8;
+    shfl.sync.bfly.b32 %f8, %f2, 8, 31, 0xffffffff;
+    add.rn.f32 %f2, %f2, %f8;
+    shfl.sync.bfly.b32 %f8, %f2, 4, 31, 0xffffffff;
+    add.rn.f32 %f2, %f2, %f8;
+    shfl.sync.bfly.b32 %f8, %f2, 2, 31, 0xffffffff;
+    add.rn.f32 %f2, %f2, %f8;
+    shfl.sync.bfly.b32 %f8, %f2, 1, 31, 0xffffffff;
+    add.rn.f32 %f2, %f2, %f8;
+    setp.eq.u32 %end, %r10, 0;
+    @%end st.global.f32 [%d5], %f2;
+    ret;
+}

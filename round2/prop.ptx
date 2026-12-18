@@ -1,0 +1,60 @@
+.version 7.5
+.target sm_80
+.address_size 64
+
+// Dense propagation for a small graph, feature width 32.
+// One warp per output row. Inner dimension n is padded to a multiple of 4.
+.visible .entry propagate(
+   .param .u64 F, .param .u64 X, .param .u64 Y, .param .u32 n
+)
+{
+   .reg .b32 %r<14>;
+   .reg .b64 %rd<14>;
+   .reg .pred %p;
+   .reg .f32 %f<14>;
+   ld.param.u64 %rd0,[F];
+   ld.param.u64 %rd1,[X];
+   ld.param.u64 %rd2,[Y];
+   ld.param.u32 %r0,[n];
+   mov.u32 %r1,%ctaid.x;
+   mov.u32 %r2,%ntid.x;
+   mov.u32 %r3,%tid.x;
+   mad.lo.u32 %r4,%r1,%r2,%r3;
+   shr.u32 %r5,%r4,5;
+   setp.ge.u32 %p,%r5,%r0;
+   @%p bra DONE;
+   and.b32 %r6,%r4,31;
+   mul.lo.u32 %r7,%r5,%r0;
+   mul.wide.u32 %rd3,%r7,4;
+   mul.wide.u32 %rd4,%r6,4;
+   mul.wide.u32 %rd5,%r4,4;
+   add.u64 %rd6,%rd0,%rd3;
+   add.u64 %rd7,%rd1,%rd4;
+   add.u64 %rd8,%rd2,%rd5;
+   mov.f32 %f0,0f00000000;
+   mov.f32 %f1,0f00000000;
+   mov.f32 %f2,0f00000000;
+   mov.f32 %f3,0f00000000;
+   mov.u32 %r8,0;
+LOOP:
+   ld.global.v4.f32 {%f4,%f5,%f6,%f7},[%rd6];
+   ld.global.f32 %f8,[%rd7];
+   ld.global.f32 %f9,[%rd7+128];
+   ld.global.f32 %f10,[%rd7+256];
+   ld.global.f32 %f11,[%rd7+384];
+   fma.rn.f32 %f0,%f4,%f8,%f0;
+   fma.rn.f32 %f1,%f5,%f9,%f1;
+   fma.rn.f32 %f2,%f6,%f10,%f2;
+   fma.rn.f32 %f3,%f7,%f11,%f3;
+   add.u64 %rd6,%rd6,16;
+   add.u64 %rd7,%rd7,512;
+   add.u32 %r8,%r8,4;
+   setp.lt.u32 %p,%r8,%r0;
+   @%p bra LOOP;
+   add.rn.f32 %f0,%f0,%f1;
+   add.rn.f32 %f2,%f2,%f3;
+   add.rn.f32 %f0,%f0,%f2;
+   st.global.f32 [%rd8],%f0;
+DONE:
+   ret;
+}
