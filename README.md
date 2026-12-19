@@ -2,6 +2,31 @@
 
 [固定物品块的精确反例](same_item_block.md) · [多用户谱判据](spectral/README.md) · [四创作者证明](spectral/four.md) · [MovieLens 实验](round2/README.md) · [论文定位](spectral/paper.md)
 
+### 多候选结果 · 每次至少三件战略物品同时竞争
+
+以下模型使用标准图传播和完整的多项 softmax。只移动一跳与三跳之间的权重，物品块和用户到用户的传播块均固定。所有创作者都能在单位球面上选取任意方向。
+
+| 研究问题 | 结果与证明 |
+|---|---|
+| 每位创作者都能改变每个请求的用户表示时，能否精确判断均衡？ | [最远竞争对的模仿证明](spectral/multi_positive.md)给出比例型用户表示的充要条件，允许不同候选集和任意有限正温度。三跳图中可以从唯一变为无纯均衡。 |
+| 用户对内容方向的偏好强度不同会怎样？ | [两个临界点](spectral/multi.md)给出一个反馈集中在一号创作者的图族。先改变均衡方向，随后纯均衡消失。三候选算例的两个临界点约为 0.24609036、0.25。 |
+| 能否让图中所有用户都参与推荐？ | [全流量扩展](spectral/multi_traffic.md)给出五创作者、30 个发起请求的用户、每次 3 至 5 件候选的证明，附加用户的总流量有小量限制。 |
+| 反馈和流量完全对称时呢？ | [对称图的精确计数](spectral/multi_symmetric.md)在一组可验证条件下得到均衡数量从 m 到 m+1 再到 1 的变化。 |
+| 放宽分数尺度后还有哪些均衡？ | [反馈强度的界与反例](spectral/multi_scale.md)给出同轴偏好模型的一维判据、统一界及尖锐性证明。 |
+
+建议论文先讲最远竞争对的证明，再用异质强度的双阈值和对称图对照说明条件的作用。不同图中增加三跳权重的作用可能相反。首次性与实证有效性仍需另行验证。
+
+### 新推导 · 多用户、多创作者的充要条件
+
+建议先读[真实温度与奇层权重临界值](spectral/exact.md)的第 5、6 节。这族对称图允许任意多位创作者，各人等半径，所有请求等流量。只将权重从一跳移至三跳即可从无纯均衡变为唯一严格纯均衡。临界值依赖构造的背景，效应幅度可能很小。
+
+- [一般模型的精确谱刻画](spectral/exact.md)给出无限层级、有限阶误差和临界点附近所需阶数。每阶仍需全局优化，不能把一次特征值计算当作通用判定算法。
+- [有限阶局部信息的限制](spectral/local_limits.md)给出同图、同用户有限阶矩、所有同向配置收益导数一致、均衡存在性相反的构造。
+- [深度的奇偶规律](spectral/parity.md)证明均匀层权下均衡数量按奇偶最终稳定，并给出从第 23 层起一直交替的连通路径。
+- [深层极限的精确条件](spectral/deep_limit.md)处理全候选任意多档物品度数及非退化时的有限层延续。
+
+以上均为尚未同行评议的研究笔记。后续优先查重相关的对称博弈、局部信息与均衡检测研究，并检验一般非共线用户在多候选图中的均衡变化。
+
 在仓库根目录用 Python 3.10 或以上版本可复核理论算例。以下命令只使用标准库。
 
 ```shell
@@ -9,6 +34,13 @@ python verify.py
 python same_item_block.py
 python spectral/four.py
 python spectral/ring.py
+python spectral/transition.py
+python spectral/local_limits.py
+python spectral/exact_demo.py
+python spectral/parity.py
+python spectral/multi_positive.py
+python spectral/multi.py
+python spectral/multi_symmetric.py
 ```
 
 原始数据和模型检查点未随仓库分发。下载与训练步骤见[第二轮实验记录](round2/README.md)。
