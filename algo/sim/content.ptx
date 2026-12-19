@@ -1,0 +1,33 @@
+.version 7.5
+.target sm_80
+.address_size 64
+
+// Add a fixed content contribution to the propagated ID embeddings.
+.visible .entry add_content(
+    .param .u64 _emb,
+    .param .u64 _offset,
+    .param .u32 _count
+)
+{
+    .reg .pred %end;
+    .reg .b32 %r<5>;
+    .reg .b64 %d<3>;
+    .reg .f32 %f<3>;
+    mov.u32 %r0, %ctaid.x;
+    mov.u32 %r1, %ntid.x;
+    mov.u32 %r2, %tid.x;
+    mad.lo.u32 %r3, %r0, %r1, %r2;
+    ld.param.u32 %r4, [_count];
+    setp.ge.u32 %end, %r3, %r4;
+    @%end ret;
+    ld.param.u64 %d0, [_emb];
+    ld.param.u64 %d1, [_offset];
+    mul.wide.u32 %d2, %r3, 4;
+    add.u64 %d0, %d0, %d2;
+    add.u64 %d1, %d1, %d2;
+    ld.global.f32 %f0, [%d0];
+    ld.global.f32 %f1, [%d1];
+    add.rn.f32 %f2, %f0, %f1;
+    st.global.f32 [%d0], %f2;
+    ret;
+}
