@@ -1,0 +1,602 @@
+[
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 0,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 146,
+   "n_eval": 988,
+   "rec_base": 0.03137651821862348,
+   "rec_edit": 0.03340080971659919
+  },
+  "unedited_undragged": {
+   "n_items": 1189,
+   "n_eval": 11471,
+   "rec_base": 0.03530642489756778,
+   "rec_edit": 0.03495771946648069
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3854,
+   "rec_base": 0.03632589517384536,
+   "rec_edit": 0.03918007265179035
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03530926255133942,
+   "rec_edit": 0.0358609697787041
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 0,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 146,
+   "n_eval": 988,
+   "rec_base": 0.03137651821862348,
+   "rec_edit": 0.032388663967611336
+  },
+  "unedited_undragged": {
+   "n_items": 1189,
+   "n_eval": 11471,
+   "rec_base": 0.03487054310870892,
+   "rec_edit": 0.034521837677621826
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3854,
+   "rec_base": 0.03580695381421899,
+   "rec_edit": 0.03943954333160353
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.034880156930055785,
+   "rec_edit": 0.0355544657635015
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 1,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 127,
+   "n_eval": 975,
+   "rec_base": 0.02666666666666667,
+   "rec_edit": 0.022564102564102566
+  },
+  "unedited_undragged": {
+   "n_items": 1208,
+   "n_eval": 11241,
+   "rec_base": 0.04020994573436527,
+   "rec_edit": 0.03869762476647985
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 4097,
+   "rec_base": 0.042958262143031486,
+   "rec_edit": 0.04637539663168172
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.040090725188499966,
+   "rec_edit": 0.03966161956721633
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 1,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 127,
+   "n_eval": 975,
+   "rec_base": 0.027692307692307693,
+   "rec_edit": 0.02358974358974359
+  },
+  "unedited_undragged": {
+   "n_items": 1208,
+   "n_eval": 11241,
+   "rec_base": 0.04029890579129971,
+   "rec_edit": 0.03878658482341429
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 4097,
+   "rec_base": 0.0427141811081279,
+   "rec_edit": 0.04637539663168172
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.04015202599154049,
+   "rec_edit": 0.03978422117329737
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 2,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 163,
+   "n_eval": 1204,
+   "rec_base": 0.050664451827242524,
+   "rec_edit": 0.04318936877076412
+  },
+  "unedited_undragged": {
+   "n_items": 1172,
+   "n_eval": 11299,
+   "rec_base": 0.036374900433666695,
+   "rec_edit": 0.036817417470572614
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3810,
+   "rec_base": 0.03700787401574803,
+   "rec_edit": 0.03622047244094488
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03757739226383865,
+   "rec_edit": 0.03714828664255502
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 2,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 163,
+   "n_eval": 1204,
+   "rec_base": 0.049003322259136214,
+   "rec_edit": 0.04318936877076412
+  },
+  "unedited_undragged": {
+   "n_items": 1172,
+   "n_eval": 11299,
+   "rec_base": 0.03628639702628551,
+   "rec_edit": 0.0369059208779538
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3810,
+   "rec_base": 0.03700787401574803,
+   "rec_edit": 0.03753280839895013
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.0373934898547171,
+   "rec_edit": 0.03751609146079814
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 3,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 310,
+   "n_eval": 1689,
+   "rec_base": 0.03315571343990527,
+   "rec_edit": 0.03493191237418591
+  },
+  "unedited_undragged": {
+   "n_items": 1025,
+   "n_eval": 10938,
+   "rec_base": 0.03711830316328396,
+   "rec_edit": 0.03720972755531176
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3686,
+   "rec_base": 0.0341833966359197,
+   "rec_edit": 0.03608247422680412
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03604487218782566,
+   "rec_edit": 0.03671918102127138
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 3,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 310,
+   "n_eval": 1689,
+   "rec_base": 0.03315571343990527,
+   "rec_edit": 0.03315571343990527
+  },
+  "unedited_undragged": {
+   "n_items": 1025,
+   "n_eval": 10938,
+   "rec_base": 0.03693545437922838,
+   "rec_edit": 0.036752605595172794
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3686,
+   "rec_base": 0.0341833966359197,
+   "rec_edit": 0.03581117742810635
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.035922270581744624,
+   "rec_edit": 0.0361674737939067
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 4,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 170,
+   "n_eval": 1371,
+   "rec_base": 0.03938730853391685,
+   "rec_edit": 0.03574033552151714
+  },
+  "unedited_undragged": {
+   "n_items": 1165,
+   "n_eval": 11121,
+   "rec_base": 0.04280190630338998,
+   "rec_edit": 0.04334142613074364
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3821,
+   "rec_base": 0.03506935357236326,
+   "rec_edit": 0.03820989269824653
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.04070373321890517,
+   "rec_edit": 0.041500643658431924
+  }
+ },
+ {
+  "rule": "R1",
+  "lam": 0.02,
+  "seed": 4,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 170,
+   "n_eval": 1371,
+   "rec_base": 0.03938730853391685,
+   "rec_edit": 0.0350109409190372
+  },
+  "unedited_undragged": {
+   "n_items": 1165,
+   "n_eval": 11121,
+   "rec_base": 0.04181278661990828,
+   "rec_edit": 0.04244222641848754
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3821,
+   "rec_base": 0.03480764197853965,
+   "rec_edit": 0.03847160429207014
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03996812358241893,
+   "rec_edit": 0.040887635628026726
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 0,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 126,
+   "n_eval": 759,
+   "rec_base": 0.030303030303030304,
+   "rec_edit": 0.034255599472990776
+  },
+  "unedited_undragged": {
+   "n_items": 1209,
+   "n_eval": 11700,
+   "rec_base": 0.03572649572649573,
+   "rec_edit": 0.03632478632478633
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3854,
+   "rec_base": 0.03580695381421899,
+   "rec_edit": 0.036585365853658534
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03549316496046098,
+   "rec_edit": 0.03629007539998774
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 0,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 126,
+   "n_eval": 759,
+   "rec_base": 0.028985507246376812,
+   "rec_edit": 0.034255599472990776
+  },
+  "unedited_undragged": {
+   "n_items": 1209,
+   "n_eval": 11700,
+   "rec_base": 0.035897435897435895,
+   "rec_edit": 0.03641025641025641
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3854,
+   "rec_base": 0.03554748313440581,
+   "rec_edit": 0.03762324857291126
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03549316496046098,
+   "rec_edit": 0.03659657941519034
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 1,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 90,
+   "n_eval": 515,
+   "rec_base": 0.031067961165048542,
+   "rec_edit": 0.02912621359223301
+  },
+  "unedited_undragged": {
+   "n_items": 1245,
+   "n_eval": 11701,
+   "rec_base": 0.03871463977437826,
+   "rec_edit": 0.0382873258695838
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 4097,
+   "rec_base": 0.044422748352453016,
+   "rec_edit": 0.043934586282645835
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03990682277937841,
+   "rec_edit": 0.03941641635505425
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 1,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 90,
+   "n_eval": 515,
+   "rec_base": 0.02912621359223301,
+   "rec_edit": 0.027184466019417475
+  },
+  "unedited_undragged": {
+   "n_items": 1245,
+   "n_eval": 11701,
+   "rec_base": 0.03837278865054269,
+   "rec_edit": 0.038030937526707116
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 4097,
+   "rec_base": 0.04417866731754943,
+   "rec_edit": 0.04417866731754943
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.03953901796113529,
+   "rec_edit": 0.03923251394593269
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 2,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 141,
+   "n_eval": 1003,
+   "rec_base": 0.06580259222333001,
+   "rec_edit": 0.05982053838484546
+  },
+  "unedited_undragged": {
+   "n_items": 1194,
+   "n_eval": 11500,
+   "rec_base": 0.036521739130434785,
+   "rec_edit": 0.036434782608695655
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3810,
+   "rec_base": 0.03858267716535433,
+   "rec_edit": 0.03963254593175853
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.038803408324649055,
+   "rec_edit": 0.03861950591552749
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 2,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 141,
+   "n_eval": 1003,
+   "rec_base": 0.06480558325024925,
+   "rec_edit": 0.05982053838484546
+  },
+  "unedited_undragged": {
+   "n_items": 1194,
+   "n_eval": 11500,
+   "rec_base": 0.036,
+   "rec_edit": 0.036695652173913046
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3810,
+   "rec_base": 0.03753280839895013,
+   "rec_edit": 0.03989501312335958
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.038129099491203335,
+   "rec_edit": 0.03886470912768957
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 3,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 263,
+   "n_eval": 1018,
+   "rec_base": 0.023575638506876228,
+   "rec_edit": 0.023575638506876228
+  },
+  "unedited_undragged": {
+   "n_items": 1072,
+   "n_eval": 11609,
+   "rec_base": 0.036609527091050045,
+   "rec_edit": 0.0365233870273064
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3686,
+   "rec_base": 0.033640803038524146,
+   "rec_edit": 0.033640803038524146
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.035125360142217864,
+   "rec_edit": 0.03506405933917734
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 3,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 263,
+   "n_eval": 1018,
+   "rec_base": 0.022593320235756387,
+   "rec_edit": 0.023575638506876228
+  },
+  "unedited_undragged": {
+   "n_items": 1072,
+   "n_eval": 11609,
+   "rec_base": 0.0365233870273064,
+   "rec_edit": 0.03626496683607546
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3686,
+   "rec_base": 0.03336950623982637,
+   "rec_edit": 0.033098209441128595
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.0349414577330963,
+   "rec_edit": 0.034757555323974745
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 4,
+  "mode": "stale",
+  "dragged": {
+   "n_items": 140,
+   "n_eval": 764,
+   "rec_base": 0.031413612565445025,
+   "rec_edit": 0.032722513089005235
+  },
+  "unedited_undragged": {
+   "n_items": 1195,
+   "n_eval": 11728,
+   "rec_base": 0.04357094133697135,
+   "rec_edit": 0.04357094133697135
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3821,
+   "rec_base": 0.03376079560324522,
+   "rec_edit": 0.033499084009421615
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.04070373321890517,
+   "rec_edit": 0.04070373321890517
+  }
+ },
+ {
+  "rule": "R2",
+  "lam": 0.1,
+  "seed": 4,
+  "mode": "fresh",
+  "dragged": {
+   "n_items": 140,
+   "n_eval": 764,
+   "rec_base": 0.031413612565445025,
+   "rec_edit": 0.032722513089005235
+  },
+  "unedited_undragged": {
+   "n_items": 1195,
+   "n_eval": 11728,
+   "rec_base": 0.04322987721691678,
+   "rec_edit": 0.04331514324693042
+  },
+  "edited": {
+   "n_items": 347,
+   "n_eval": 3821,
+   "rec_base": 0.033499084009421615,
+   "rec_edit": 0.03323737241559801
+  },
+  "all": {
+   "n_items": 1682,
+   "n_eval": 16313,
+   "rec_base": 0.04039722920370257,
+   "rec_edit": 0.04045853000674309
+  }
+ }
+]

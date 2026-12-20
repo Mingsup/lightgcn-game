@@ -1,0 +1,65 @@
+seed 0: eligible 2916, moved 291 (per tier [97, 97, 97]), heat cuts [4.0, 150.0], 9s
+trained to day 57 at 322s
+  N k=0: R@10 all 0.0530, moved 0.0452 (10356 rows) at 324s
+  N k=1: R@10 all 0.0551, moved 0.1391 (7007 rows) at 332s
+  N k=2: R@10 all 0.0502, moved 0.0582 (5657 rows) at 337s
+  N k=3: R@10 all 0.0516, moved 0.0582 (4144 rows) at 341s
+  N k=4: R@10 all 0.0541, moved 0.0867 (3366 rows) at 345s
+  M k=0: R@10 all 0.0511, moved 0.0001 (10356 rows) at 347s
+  M k=1: R@10 all 0.0529, moved 0.1033 (7007 rows) at 354s
+  M k=2: R@10 all 0.0504, moved 0.0437 (5657 rows) at 360s
+  M k=3: R@10 all 0.0498, moved 0.0567 (4144 rows) at 364s
+  M k=4: R@10 all 0.0527, moved 0.0882 (3366 rows) at 368s
+saved 367.7266294956207
+seed 1: eligible 2916, moved 291 (per tier [97, 97, 97]), heat cuts [4.0, 150.0], 9s
+trained to day 57 at 322s
+  N k=0: R@10 all 0.0499, moved 0.0674 (8514 rows) at 324s
+  N k=1: R@10 all 0.0520, moved 0.0169 (6514 rows) at 331s
+  N k=2: R@10 all 0.0522, moved 0.0310 (5160 rows) at 336s
+  N k=3: R@10 all 0.0487, moved 0.0540 (4281 rows) at 341s
+  N k=4: R@10 all 0.0526, moved 0.0890 (3957 rows) at 344s
+  M k=0: R@10 all 0.0453, moved 0.0023 (8514 rows) at 346s
+  M k=1: R@10 all 0.0518, moved 0.0003 (6514 rows) at 353s
+  M k=2: R@10 all 0.0508, moved 0.0161 (5160 rows) at 359s
+  M k=3: R@10 all 0.0480, moved 0.0813 (4281 rows) at 363s
+  M k=4: R@10 all 0.0490, moved 0.0890 (3957 rows) at 367s
+saved 366.84395480155945
+seed 2: eligible 2916, moved 291 (per tier [97, 97, 97]), heat cuts [4.0, 150.0], 9s
+trained to day 57 at 321s
+  N k=0: R@10 all 0.0541, moved 0.0394 (7969 rows) at 323s
+  N k=1: R@10 all 0.0548, moved 0.0241 (6006 rows) at 331s
+  N k=2: R@10 all 0.0469, moved 0.0247 (5213 rows) at 336s
+  N k=3: R@10 all 0.0653, moved 0.0511 (4070 rows) at 340s
+  N k=4: R@10 all 0.0559, moved 0.0668 (3995 rows) at 344s
+  M k=0: R@10 all 0.0548, moved 0.0003 (7969 rows) at 346s
+  M k=1: R@10 all 0.0538, moved 0.0015 (6006 rows) at 353s
+  M k=2: R@10 all 0.0466, moved 0.0295 (5213 rows) at 359s
+  M k=3: R@10 all 0.0647, moved 0.0698 (4070 rows) at 363s
+  M k=4: R@10 all 0.0543, moved 0.0438 (3995 rows) at 367s
+saved 366.6886727809906
+seed 3: eligible 2916, moved 291 (per tier [97, 97, 97]), heat cuts [4.0, 150.0], 9s
+trained to day 57 at 322s
+  N k=0: R@10 all 0.0514, moved 0.0602 (7959 rows) at 324s
+  N k=1: R@10 all 0.0571, moved 0.0528 (6020 rows) at 331s
+  N k=2: R@10 all 0.0504, moved 0.0451 (4766 rows) at 336s
+  N k=3: R@10 all 0.0515, moved 0.0481 (3826 rows) at 341s
+  N k=4: R@10 all 0.0534, moved 0.0730 (3451 rows) at 344s
+  M k=0: R@10 all 0.0477, moved 0.0013 (7959 rows) at 346s
+  M k=1: R@10 all 0.0559, moved 0.0078 (6020 rows) at 353s
+  M k=2: R@10 all 0.0483, moved 0.0258 (4766 rows) at 359s
+  M k=3: R@10 all 0.0499, moved 0.0455 (3826 rows) at 363s
+  M k=4: R@10 all 0.0522, moved 0.0675 (3451 rows) at 367s
+saved 366.9135117530823
+seed 4: eligible 2916, moved 291 (per tier [97, 97, 97]), heat cuts [4.0, 150.0], 9s
+trained to day 57 at 322s
+  N k=0: R@10 all 0.0372, moved 0.0339 (8843 rows) at 324s
+  N k=1: R@10 all 0.0559, moved 0.1392 (6564 rows) at 331s
+  N k=2: R@10 all 0.0514, moved 0.0827 (4682 rows) at 336s
+  N k=3: R@10 all 0.0520, moved 0.0653 (3951 rows) at 341s
+  N k=4: R@10 all 0.0531, moved 0.1002 (3782 rows) at 344s
+  M k=0: R@10 all 0.0367, moved 0.0001 (8843 rows) at 346s
+  M k=1: R@10 all 0.0510, moved 0.0788 (6564 rows) at 353s
+  M k=2: R@10 all 0.0509, moved 0.0609 (4682 rows) at 359s
+  M k=3: R@10 all 0.0506, moved 0.0418 (3951 rows) at 363s
+  M k=4: R@10 all 0.0529, moved 0.0796 (3782 rows) at 367s
+saved 366.85095286369324

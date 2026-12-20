@@ -1,0 +1,24 @@
+replay+load 16s, lam=0.0030
+examples pre 2000000 ft 715130 eval 275469
+pretrained loss 6.718 at 241s
+base: ft loss 5.776, stale R@10 0.0117, retrain R@10 0.0360 at 301s
+edit: ft loss 5.756, stale R@10 0.0114, retrain R@10 0.0362 at 362s
+saved 362.21853518486023
+replay+load 17s, lam=0.0030
+examples pre 2000000 ft 715130 eval 275469
+pretrained loss 6.331 at 242s
+base: ft loss 6.064, stale R@10 0.0108, retrain R@10 0.0377 at 302s
+edit: ft loss 6.072, stale R@10 0.0109, retrain R@10 0.0373 at 362s
+saved 362.58262181282043
+replay+load 16s, lam=0.0032
+examples pre 2000000 ft 715130 eval 275469
+pretrained loss 7.082 at 240s
+base: ft loss 5.798, stale R@10 0.0125, retrain R@10 0.0378 at 300s
+edit: ft loss 5.814, stale R@10 0.0125, retrain R@10 0.0380 at 360s
+saved 360.5173008441925
+replay+load 16s, lam=0.0033
+examples pre 2000000 ft 715130 eval 275469
+pretrained loss 6.129 at 240s
+base: ft loss 5.777, stale R@10 0.0093, retrain R@10 0.0300 at 300s
+edit: ft loss 5.786, stale R@10 0.0091, retrain R@10 0.0323 at 360s
+saved 360.59185671806335

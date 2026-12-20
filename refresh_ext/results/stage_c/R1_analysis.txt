@@ -1,0 +1,30 @@
+R1: 5 seeds: ['s0', 's1', 's2', 's3', 's4']
+  \R1_s0.npz: eval 275469, items dragged 194, sid2-only 0, edited 640, eval share dragged 3.886%
+  \R1_s1.npz: eval 275469, items dragged 70, sid2-only 3, edited 640, eval share dragged 1.266%
+  \R1_s2.npz: eval 275469, items dragged 70, sid2-only 0, edited 640, eval share dragged 0.461%
+  \R1_s3.npz: eval 275469, items dragged 56, sid2-only 1, edited 640, eval share dragged 0.577%
+  \R1_s4.npz: eval 275469, items dragged 82, sid2-only 4, edited 640, eval share dragged 0.402%
+
+variant metric group      | base     edit     ¦¤rel     95% CI            per-seed ¦¤rel
+retrain hit  all        |  49343.0  50246.0 +1.83%  [-0.02%, +3.89%]  +2.9% +0.6% -1.2% +0.5% +7.5%
+retrain hit  dragged    |   1206.0   1445.0 +19.82%  [+11.77%, +32.27%]  +38.6% +4.0% +120.0% +2.8% +37.9%
+retrain hit  edited     |   1903.0   1726.0 -9.30%  [-18.80%, -4.35%]  +1.1% +0.5% -48.1% -4.7% -4.9%
+retrain hit  unaffected |  46234.0  47075.0 +1.82%  [-0.12%, +4.08%]  +1.0% +0.5% +0.3% +0.4% +7.9%
+retrain ndcg all        |  26961.9  26880.7 -0.30%  [-0.82%, +0.41%]  +1.2% +1.9% -5.7% -1.5% +4.4%
+retrain ndcg dragged    |    750.5    753.2 +0.37%  [-12.58%, +20.38%]  +28.6% -2.3% +67.2% -25.6% +72.4%
+retrain ndcg edited     |    963.4    910.4 -5.50%  [-13.83%, -1.34%]  +7.3% +2.2% -37.9% -7.7% -3.6%
+retrain ndcg unaffected |  25248.1  25217.0 -0.12%  [-0.45%, +0.35%]  -0.1% +2.0% -5.0% -0.2% +4.6%
+stale   hit  all        |  15329.0  14344.0 -6.43%  [-9.44%, -3.02%]  -28.1% -2.6% +1.3% -0.1% -2.0%
+stale   hit  dragged    |    130.0     12.0 -90.77%  [-95.71%, -84.30%]  -93.1% +nan% +nan% +nan% +nan%
+stale   hit  edited     |   2074.0   1962.0 -5.40%  [-20.66%, -1.92%]  -84.8% -6.4% +17.9% -1.8% +0.4%
+stale   hit  unaffected |  13125.0  12370.0 -5.75%  [-10.85%, -1.12%]  -23.3% -1.2% +0.2% -0.1% -2.9%
+stale   ndcg all        |   8348.9   7929.0 -5.03%  [-5.52%, -4.10%]  -25.5% -2.9% +1.6% +0.1% -2.3%
+stale   ndcg dragged    |     54.7      4.6 -91.60%  [-96.44%, -85.12%]  -94.6% +nan% +nan% +nan% +nan%
+stale   ndcg edited     |   1489.0   1451.3 -2.53%  [-16.47%, -0.74%]  -80.9% -4.3% +24.0% -2.0% +0.0%
+stale   ndcg unaffected |   6805.2   6473.1 -4.88%  [-6.90%, -2.71%]  -21.0% -2.2% +0.2% +0.1% -4.2%
+\R1_s0.npz: dragged w/ eval 81; to busier code 39 (¦¤rel +8.3%); to quieter code 42 (¦¤rel +101.2%)
+\R1_s1.npz: dragged w/ eval 18; to busier code 14 (¦¤rel +7.4%); to quieter code 4 (¦¤rel -56.2%)
+\R1_s2.npz: dragged w/ eval 19; to busier code 14 (¦¤rel +0.0%); to quieter code 5 (¦¤rel +600.0%)
+\R1_s3.npz: dragged w/ eval 14; to busier code 8 (¦¤rel +2.8%); to quieter code 6 (¦¤rel +0.0%)
+\R1_s4.npz: dragged w/ eval 14; to busier code 6 (¦¤rel +100.0%); to quieter code 8 (¦¤rel +35.7%)
+pooled: to busier code ¦¤rel +6.2% (base hits 989); to quieter code ¦¤rel +82.0% (base hits 217)

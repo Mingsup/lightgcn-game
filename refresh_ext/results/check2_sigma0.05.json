@@ -1,0 +1,58 @@
+[
+ {
+  "m": 1,
+  "items": 1682,
+  "items_per_code": 26.28125,
+  "single_ever": 3.3333333333333335,
+  "single_ever_median": 1.0,
+  "single_iw": 10.28888888888889,
+  "single_persist": 1.0222222222222221,
+  "single_ever_frac": 0.001981767736821245,
+  "rate_drag_ever_frac": 0.1185476815398075,
+  "rate_drag_iw_per_edit": 6.4641350210970465,
+  "rate_self_iw_per_edit": 4.654008438818565,
+  "base_switch_rate": 0.00660267436053931
+ },
+ {
+  "m": 2,
+  "items": 3364,
+  "items_per_code": 52.5625,
+  "single_ever": 9.044444444444444,
+  "single_ever_median": 3.0,
+  "single_iw": 18.644444444444446,
+  "single_persist": 2.2,
+  "single_ever_frac": 0.002688598229620822,
+  "rate_drag_ever_frac": 0.09565977916256696,
+  "rate_drag_iw_per_edit": 4.084656084656085,
+  "rate_self_iw_per_edit": 4.129100529100529,
+  "base_switch_rate": 0.007134402337753611
+ },
+ {
+  "m": 4,
+  "items": 6728,
+  "items_per_code": 105.125,
+  "single_ever": 18.977777777777778,
+  "single_ever_median": 5.0,
+  "single_iw": 32.18888888888889,
+  "single_persist": 3.566666666666667,
+  "single_ever_frac": 0.002820716078742238,
+  "rate_drag_ever_frac": 0.10337103207124515,
+  "rate_drag_iw_per_edit": 3.8335991493886232,
+  "rate_self_iw_per_edit": 3.754385964912281,
+  "base_switch_rate": 0.008609369509330672
+ },
+ {
+  "m": 8,
+  "items": 13456,
+  "items_per_code": 210.25,
+  "single_ever": 21.8,
+  "single_ever_median": 9.5,
+  "single_iw": 35.111111111111114,
+  "single_persist": 3.911111111111111,
+  "single_ever_frac": 0.0016200951248513675,
+  "rate_drag_ever_frac": 0.09725978744911619,
+  "rate_drag_iw_per_edit": 2.9325365205843297,
+  "rate_self_iw_per_edit": 3.5901726427622846,
+  "base_switch_rate": 0.00921738889197137
+ }
+]
